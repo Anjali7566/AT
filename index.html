@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Responsive Mobile-First Webpage</title>
+  <meta name="description" content="Mobile-first responsive layout with header, nav, menu bar, body and footer with dummy links." />
+  <meta name="theme-color" content="#0f1724" />
+  <link rel="canonical" href="https://example.com/" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Skip to content</a>
+
+  <div class="site">
+
+    <header class="site-header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">RF</div>
+        <div>
+          <h1>ResponsiveFirst</h1>
+          <p>Mobile-first Example</p>
+        </div>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="mainContent">
+      <section class="hero" id="home">
+        <h2>Mobile-first Responsive Layout</h2>
+        <p>This example uses semantic HTML, accessible nav, and flexible CSS grid. Resize your browser to see it adapt.</p>
+      </section>
+
+      <section class="cards" id="features">
+        <article class="card">
+          <h3>Fast by Design</h3>
+          <p>Small CSS footprint and optimized assets for great mobile performance.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible</h3>
+          <p>Semantic HTML and ARIA attributes help assistive technologies navigate easily.</p>
+        </article>
+        <article class="card">
+          <h3>Flexible Layout</h3>
+          <p>Grid and flexbox for smooth reflow from mobile to desktop screens.</p>
+        </article>
+        <article class="card">
+          <h3>Easy to Extend</h3>
+          <p>Simple modular structure for adding new sections and content.</p>
+        </article>
+        <article class="card">
+          <h3>Utility-ready</h3>
+          <p>CSS variables for easy color and theme customization.</p>
+        </article>
+        <article class="card">
+          <h3>Footer Links</h3>
+          <p>Dummy footer links for navigation and policy references.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-top">
+        <div class="brand-footer">
+          <strong>ResponsiveFirst</strong>
+          <div class="copyright">© <span id="year"></span> — All rights reserved</div>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer links">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+        <a href="#help">Help Center</a>
+        <a href="#sitemap">Sitemap</a>
+      </nav>
+    </footer>
+
+  </div>
+
+  <script src="js/index.js" defer></script>
+</body>
+</html>
